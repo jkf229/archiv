@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="1.0">
+  <head>
+    <title>Liferea</title>
+  </head>
+  <body>
+    <outline title="Castellano" text="Castellano">
+      <outline type="rss" title="elDiario.es-Cantabria" text="elDiario.es-Cantabria" xmlUrl="https://www.eldiario.es/rss/cantabria/" htmlUrl=""/>
+      <outline type="rss" title="elDiario.es-elDiario.es" text="elDiario.es-elDiario.es" xmlUrl="https://www.eldiario.es/rss" htmlUrl=""/>
+      <outline type="rss" title="EL PAIS" text="EL PAIS" xmlUrl="https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada" htmlUrl=""/>
+      <outline type="rss" title="GOBIERNO" text="GOBIERNO" xmlUrl="https://www.cantabria.es/o/GOBIERNO/feed/group16413/eid4008216/27146/size20" htmlUrl=""/>
+      <outline type="rss" title="eldiariocantabria.es" text="eldiariocantabria.es" xmlUrl="https://eldiariocantabria.publico.es/rss/" htmlUrl=""/>
+      <outline type="rss" title="Europa Press" text="Europa Press" xmlUrl="https://www.europapress.es/rss/rss.aspx?ch=281" htmlUrl=""/>
+    </outline>
+    <outline title="Ingles" text="Ingles">
+      <outline type="rss" title="Planet Debian" text="Planet Debian" xmlUrl="https://planet.debian.org/rss20.xml" htmlUrl=""/>
+      <outline type="rss" title="The Guardian" text="The Guardian" xmlUrl="https://www.theguardian.com/rss" htmlUrl=""/>
+     </outline>
+       
+        <outline text="Podcast" title="Podcast">
+			<outline type="rss" text="El sotano" title="El sotano" xmlUrl="http://api.rtve.es/api/programas/22331/audios.rss" htmlUrl=""/>
+            <outline type="rss" text="A hombros de gigantes" title="A hombros de gigantes" xmlUrl="http://api.rtve.es/api/programas/1873/audios.rss" htmlUrl=""/>
+           <outline type="rss" text="A vivir que son dos dias" title="A vivir que son dos dias" xmlUrl="https://fapi-top.prisasd.com/podcast/playser/a_vivir_que_son_dos_dias/itunestfp/podcast.xml" htmlUrl=""/>
+            <outline type="rss" text="Nadie Sabe Nada" title="Nadie Sabe Nada" xmlUrl="https://fapi-top.prisasd.com/podcast/playser/nadie_sabe_nada/itunestfp/podcast.xml" htmlUrl=""/>
+            <outline type="rss" text="Sofa Sonoro" title="Sofa Sonoro" xmlUrl="https://fapi-top.prisasd.com/podcast/playser/sofa_sonoro/itunestfp/podcast.xml" htmlUrl=""/>
+        </outline>    
+  </body>
+</opml>
